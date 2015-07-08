@@ -15,3 +15,4 @@
   4. Build application and start project Orion.Web
 4. An Installation screen will be shown, click Install and installation result should show successful installation
 5. Click Back to default page to show Orion Framework home screen
+6. You can login with credentials login: admin, passoword: admin
