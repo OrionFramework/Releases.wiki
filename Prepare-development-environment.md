@@ -12,7 +12,8 @@
   1. Open SQL Script Solution -> SQL Scripts -> Orion.SQL -> InitAll.sql
   2. Turn on SQLCMD mode ON
   3. Connect to your Microsoft SQL Server and run script
-  4. Build application and start project Orion.Web
+  4. Start Windows services configuration and start Distributed Transaction Coordinator. Also set its start as automatic
+  5. Build application and start project Orion.Web
 4. An Installation screen will be shown, click Install and installation result should show successful installation
 5. Click Back to default page to show Orion Framework home screen
 6. You can login with credentials login: admin, passoword: admin
